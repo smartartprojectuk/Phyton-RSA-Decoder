@@ -1,0 +1,16 @@
+from Crypto.Util.number import inverse
+
+# in put data
+
+p = 157
+q = 199
+e = 163
+c = 16341
+
+n = p * q
+phi = (p - 1) * (q - 1)
+d = inverse(e, phi)
+
+m = pow(c, d, n)
+
+print(m)
